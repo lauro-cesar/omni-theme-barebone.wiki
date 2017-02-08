@@ -1,11 +1,6 @@
-O objetivo dessa wiki é fornecer todas as informações necessárias para o desenvolvimento de templates para o OmniEshops.
+Os templates no sistema **OmniEshops** são uma combinação de renderização do tipo server side e client side.
 
-Nela iremos cobrir:
+No lado servidor existe apenas um template, responsável por carregar o **skeleton** do site e passar o trabalho de renderização para o omni-webapp, um aplicativo JS responsável por renderizar as páginas e responder as interações do usuário.
 
-* Como ativar o modo developer no dashboard
-* Os princípios básicos no desenvolvimento de templates no ambiente OmniEshops
-* Criação, passo a passo de um template.
-* Como enviar e testar o template.
-* Como monetizar com o desenvolvimento de templates
-
+Está previsto um release público do omni-webapp. O sistema está recebendo updates diários, manteremos os desenvolvedores informados.
 
