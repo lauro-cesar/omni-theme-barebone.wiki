@@ -1,4 +1,4 @@
-Os templates no sistema **OmniEshops** são uma combinação de renderização do tipo server side e client side.
+Os templates no sistema **OmniEshops** são uma combinação de renderização do tipo server-side e client-side.
 
 No lado servidor existe apenas um template, responsável por carregar o **skeleton** do site e passar o trabalho de renderização para o omni-webapp, um aplicativo JS responsável por renderizar as páginas e responder as interações do usuário.
 
