@@ -1,1 +1,1 @@
-[[https://github.com/lauro-cesar/omni-theme-barebone/documentation/wiki/static/enable_developer_console.png|alt=Ativando o console do WebMaster]]
+[[https://github.com/lauro-cesar/omni-theme-barebone/blob/master/documentation/wiki/static/enable_developer_console.png|alt=Ativando o console do WebMaster]]
