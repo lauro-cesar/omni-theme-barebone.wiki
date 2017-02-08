@@ -4,3 +4,5 @@ No lado servidor existe apenas um template, responsável por carregar o **skelet
 
 Está previsto um release público do omni-webapp. O sistema está recebendo updates diários, manteremos os desenvolvedores informados.
 
+[![Everything Is AWESOME](http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
+
